@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="..\lab1\Program.cs" Link="Shared\Lab1.cs" />
+    <Compile Include="..\lab2\lab2.cs" Link="Shared\Lab2.cs" />
+    <Compile Include="..\lab3\lab3.cs" Link="Shared\Lab3.cs" />
+    <Compile Include="..\lab4\lab4.cs" Link="Shared\Lab4.cs" />
+    <Compile Include="..\lab6\lab6.cs" Link="Shared\Lab6.cs" />
+  </ItemGroup>
+</Project>
