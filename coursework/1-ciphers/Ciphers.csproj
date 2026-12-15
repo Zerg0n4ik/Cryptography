@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../../1pack/lab2/lab2.cs" Link="Labs/Encryption.cs" />
+    <Compile Include="../../1pack/lab3/lab3.cs" Link="Labs/FeistelNetwork.cs" />
+  </ItemGroup>
+</Project>

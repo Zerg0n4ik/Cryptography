@@ -6,7 +6,7 @@ public enum BitOrder
     LbFirst
 }
 
-class PBoxStuff
+static class PBoxStuff
 {
     static public int GetBit(byte[] value, int index, BitOrder bitOrder, int startIndex)
     {

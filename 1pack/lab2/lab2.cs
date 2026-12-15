@@ -182,17 +182,17 @@ public class EncryptionAlgoritm
         return answer;
     }
 
-    private async Task<byte[]> EncryptionMode(byte[] data)
+    private Task<byte[]> EncryptionMode(byte[] data)
     {
         return _encryptionMode switch
         {
-            EncryptMode.ECB => EncryptionECB(data),
-            EncryptMode.CBC => await EncryptionCBC(data),
-            EncryptMode.PCBC => await EncryptionPCBC(data),
-            EncryptMode.CFB => await EncryptionCFB(data),
-            EncryptMode.OFB => await EncryptionOFB(data),
-            EncryptMode.CTR => await EncryptionCTR(data),
-            EncryptMode.RandomDelta => await EncryptionRandomDelta(data),
+            EncryptMode.ECB => Task.FromResult(EncryptionECB(data)),
+            EncryptMode.CBC => EncryptionCBC(data),
+            EncryptMode.PCBC => EncryptionPCBC(data),
+            EncryptMode.CFB => EncryptionCFB(data),
+            EncryptMode.OFB => EncryptionOFB(data),
+            EncryptMode.CTR => EncryptionCTR(data),
+            EncryptMode.RandomDelta => EncryptionRandomDelta(data),
             _ => throw new NotSupportedException()
         };
     }
